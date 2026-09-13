@@ -51,7 +51,7 @@ export default function Apps(gdkmonitor: Gdk.Monitor) {
       <Gtk.EventControllerKey onKeyPressed={onKey} />
       <box orientation={Gtk.Orientation.VERTICAL} class="mt-2.5 ml-2.5">
         <entry
-          class="rounded-t-2xl bg-surface-alt rounded-b-none text-xl p-2 border-l-2 border-t-2 border-r-2 border-solid border-muted"
+          class="rounded-t-2xl bg-surface rounded-b-none text-xl p-2 border-l-2 border-t-2 border-r-2 border-solid border-muted"
           onNotifyText={(self) =>
             setChildren(
               apps
@@ -83,7 +83,7 @@ export default function Apps(gdkmonitor: Gdk.Monitor) {
           vscrollbarPolicy={Gtk.PolicyType.EXTERNAL}
           propagateNaturalHeight={true}
           maxContentHeight={gdkmonitor.geometry.height / 2}
-          class="bg-surface rounded-b-xl border-l-2 border-b-2 border-r-2 border-solid border-muted"
+          class="bg-bg rounded-b-xl border-l-2 border-b-2 border-r-2 border-solid border-muted"
         >
           <box
             orientation={Gtk.Orientation.VERTICAL}

@@ -13,15 +13,15 @@
   --font-weight-bold: 700;
   --radius-xl: 0.75rem;
   --radius-2xl: 1rem;
-  --color-bg: #16161e;
-  --color-surface: #2f3549;
-  --color-surface-alt: #444b6a;
-  --color-muted: #787c99;
+  --color-bg: #05133a;
+  --color-surface: #29365b;
+  --color-surface-alt: #35446d;
+  --color-muted: #8792b5;
+  --color-success: #8bc9b0;
+  --color-primary: #8ca8e8;
+  --color-purple: #b3a5e8;
+  --color-danger: #e58c9d;
   --color-light: #d5d6db;
-  --color-success: #9ece6a;
-  --color-primary: #c0caf5;
-  --color-purple: #bb9af7;
-  --color-danger: #f7768e;
 }
 .mt-2\.5 {
   margin-top: calc(var(--spacing) * 2.5);

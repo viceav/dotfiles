@@ -34,7 +34,7 @@ export default function Bar(gdkmonitor: Gdk.Monitor) {
         <box
           $type="start"
           spacing={5}
-          class="ml-2.5 bg-surface rounded-xl p-1.5 border-2 border-solid border-muted"
+          class="ml-2.5 bg-bg rounded-xl p-1.5 border-2 border-solid border-muted"
         >
           <For each={createBinding(niri, "workspaces")}>
             {(ws: AstalNiri.Workspace) => (
@@ -55,19 +55,21 @@ export default function Bar(gdkmonitor: Gdk.Monitor) {
         </box>
         <box
           $type="center"
-          class="ml-2.5 bg-surface rounded-xl p-1.5 border-2 border-solid border-muted"
+          class="ml-2.5 bg-bg rounded-xl p-1.5 border-2 border-solid border-muted"
         >
           <label label={time} class="text-sm font-bold" />
         </box>
         <box
           $type="end"
           spacing={7}
-          class="mr-2.5 bg-surface rounded-xl p-1.5 border-2 border-solid border-muted"
+          class="mr-2.5 bg-bg rounded-xl p-1.5 border-2 border-solid border-muted"
         >
           <box>
             <box
               spacing={7}
-              class={vpnId.as((id) => (id ? "bg-bg rounded-xl pl-2 pr-2" : ""))}
+              class={vpnId.as((id) =>
+                id ? "bg-surface-alt rounded-xl pl-2 pr-2" : "",
+              )}
             >
               <image
                 iconName={createBinding(wifi, "iconName")}

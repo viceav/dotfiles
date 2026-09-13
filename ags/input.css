@@ -30,19 +30,13 @@ highlight {
 
 @theme {
   --color-*: initial;
-  --color-bg: #16161e;
-  --color-bg-alt: #1a1b26;
-  --color-surface: #2f3549;
-  --color-surface-alt: #444b6a;
-  --color-border: #cbccd1;
-  --color-muted: #787c99;
+  --color-bg: #05133a;
+  --color-surface: #29365b;
+  --color-surface-alt: #35446d;
+  --color-muted: #8792b5;
+  --color-success: #8bc9b0;
+  --color-primary: #8ca8e8;
+  --color-purple: #b3a5e8;
+  --color-danger: #e58c9d;
   --color-light: #d5d6db;
-  --color-accent: #a9b1d6;
-  --color-success: #9ece6a;
-  --color-primary: #c0caf5;
-  --color-purple: #bb9af7;
-  --color-danger: #f7768e;
-  --color-cyan: #2ac3de;
-  --color-blue: #0db9d7;
-  --color-teal: #b4f9f8;
 }

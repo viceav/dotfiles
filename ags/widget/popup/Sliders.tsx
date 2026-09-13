@@ -33,7 +33,7 @@ export default function Sliders(gdkmonitor: Gdk.Monitor) {
     >
       <stack
         widthRequest={200}
-        class="mt-3 bg-surface rounded-xl pt-1.5 pb-1.5 pl-2.5 pr-1.5 border-2 border-solid border-muted"
+        class="mt-3 bg-bg rounded-xl pt-1.5 pb-1.5 pl-2.5 pr-1.5 border-2 border-solid border-muted"
         visibleChildName={createConnection(
           "audio",
           [

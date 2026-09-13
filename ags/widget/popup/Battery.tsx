@@ -30,7 +30,7 @@ export default function BatteryPopup(gdkmonitor: Gdk.Monitor) {
         >
           <box
             class={
-              "bg-surface rounded-xl border-2 border-solid border-muted p-5"
+              "bg-bg rounded-xl border-2 border-solid border-muted p-5"
             }
             halign={Gtk.Align.CENTER}
             valign={Gtk.Align.CENTER}
@@ -49,7 +49,7 @@ export default function BatteryPopup(gdkmonitor: Gdk.Monitor) {
               label={"Conectar a la Corriente Eléctrica"}
             />
             <button
-              class={"bg-surface-alt"}
+              class={"bg-surface"}
               halign={Gtk.Align.END}
               label={"Salir"}
               onClicked={() => dispose()}
