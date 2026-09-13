@@ -9,7 +9,6 @@ local M = {
         lint.linters_by_ft = {
           typescriptreact = { "eslint_d" },
           typescript = { "eslint_d" },
-          python = { "ruff" },
         }
 
         vim.api.nvim_create_autocmd({ "BufWritePost" }, {
@@ -127,6 +126,7 @@ local M = {
       "ts_ls",
       "lua_ls",
       "ty",
+      "ruff",
       "texlab",
       "rust_analyzer"
     }

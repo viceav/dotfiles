@@ -4,7 +4,6 @@ local M = {
     local opts = {
       formatters_by_ft = {
         lua = { "stylua" },
-        python = { "ruff_format" },
         javascript = { "deno_fmt" },
         json = { "deno_fmt" },
         markdown = { "deno_fmt" },
@@ -12,7 +11,6 @@ local M = {
         html = { "prettier" },
         typescript = { "prettier" },
         typescriptreact = { "prettier" },
-        ocaml = { "ocamlformat" },
       },
 
       format_on_save = function(bufnr)

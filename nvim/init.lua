@@ -7,7 +7,7 @@ local delmap = vim.keymap.del
 o.termguicolors = true
 
 require "config.lazy"
-vim.cmd "colorscheme tokyonight-night"
+vim.cmd "colorscheme tokyonight-storm"
 
 g.loaded_netrw = 1
 g.loaded_netrwPlugin = 1
