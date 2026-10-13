@@ -5,6 +5,7 @@ spawn-at-startup "hypridle"
 spawn-at-startup "firefox"
 spawn-at-startup "mako"
 spawn-at-startup "fcitx5 -d"
+spawn-at-startup "sunsetr"
 
 prefer-no-csd
 screenshot-path "~/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
@@ -47,7 +48,7 @@ overview {
         softness 40
         spread 10
         offset x=0 y=10
-        color "#f0b2b750"
+        color "#fc6a39"
     }
 }
 
@@ -164,6 +165,8 @@ binds {
 
     Mod+Grave { toggle-overview; }
     Mod+O { toggle-overview; }
+    
+    Mod+Return { spawn "loginctl" "lock-session"; }
 }
 
 layout {
@@ -244,6 +247,11 @@ window-rule {
 }
 
 window-rule {
+  match app-id=r#"hyprpolkitagent"#
+  open-focused true
+}
+
+window-rule {
     match app-id=r#".*"#
     exclude app-id=r#"firefox"#
     exclude app-id=r#"org.pwmt.zathura"#
@@ -269,4 +277,8 @@ window-rule {
 
 recent-windows {
     off
+}
+
+environment {
+    XCURSOR_PATH "~/.local/share/icons"
 }

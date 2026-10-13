@@ -1,4 +1,5 @@
-aylurs-gtk-shell-git
+aylurs-gtk-shell
 libfprint-elanmoc2-git
 paru
-wl-clipboard-rs
+rtl8821ce-dkms-git
+sunsetr

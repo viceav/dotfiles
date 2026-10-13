@@ -1,11 +1,10 @@
 format = """
 $localip\
 $directory\
-$git_branch\
-$git_commit\
-$git_state\
-$git_metrics\
-$git_status\
+$jj_bookmark\
+$jj_change\
+$jj_metrics\
+$jj_status\
 $cmd_duration\
 $line_break\
 $character"""

@@ -9,3 +9,5 @@ alias pacinfo "pacman -Qei | rg -U 'Name|Description|^\n'"
 set -x fish_greeting
 set -x SSH_AUTH_SOCK $XDG_RUNTIME_DIR/ssh-agent.socket
 set -x EDITOR nvim
+
+set -x PATH "$HOME/.local/bin:$PATH"

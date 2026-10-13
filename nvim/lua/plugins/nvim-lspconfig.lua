@@ -128,7 +128,7 @@ local M = {
       "ty",
       "ruff",
       "texlab",
-      "rust_analyzer"
+      "rust_analyzer",
     }
   end,
   lazy = false,

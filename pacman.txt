@@ -19,7 +19,6 @@ firefox
 fish
 fprintd
 git
-github-cli
 grub
 gsfonts
 hypridle
@@ -36,6 +35,7 @@ lemurs
 linux
 linux-firmware-amdgpu
 linux-firmware-realtek
+linux-headers
 lvm2
 magic-wormhole
 mako
@@ -45,7 +45,6 @@ mpv-mpris
 neovim
 networkmanager
 niri
-noise-suppression-for-voice
 noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
@@ -56,20 +55,20 @@ papirus-icon-theme
 pipewire-alsa
 pipewire-pulse
 playerctl
+pnpm
 proton-vpn-cli
 ripgrep-all
 rustup
 sbctl
 sof-firmware
 spotify-launcher
-spotify-player
 starship
 steam
 sudo
 tectonic
 telegram-desktop
 texlab
-thunderbird
+tlp
 tree-sitter-cli
 ttf-jetbrains-mono
 ttf-nerd-fonts-symbols
@@ -78,6 +77,8 @@ uv
 vulkan-radeon
 wf-recorder
 wireguard-tools
+wl-clipboard
+wl-mirror
 xdg-desktop-portal-gnome
 xwayland-satellite
 yt-dlp
